@@ -1,4 +1,4 @@
-# TEMPLATE: Discord Bot Starter (discord.py 2.7, Postgres)
+# TEMPLATE: Discord Bot Starter (discord.py, Postgres)
 
 Composer spec. `template.json` is the machine-readable copy.
 
